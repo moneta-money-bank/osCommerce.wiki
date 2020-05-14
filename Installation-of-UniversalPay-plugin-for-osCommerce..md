@@ -1,10 +1,10 @@
 **Introduction**
 
-This manual is for the installation, configuration and the use of the payment module for osCommerce v2.x and MONETA. Before installing ensure you have the required details for setup. You will need:
+This manual is for the installation, configuration and the use of the payment module for osCommerce v2.x and UniversalPay. Before installing ensure you have the required details for setup. You will need:
 
-- MONETA Merchant ID
-- MONETA password
-- MONETA payment plugin
+- UniversalPay Merchant ID
+- UniversalPay password
+- UniversalPay payment plugin
 - osCommerce administrator login details.
 
 ## System requirements:
@@ -15,7 +15,7 @@ osCommerce version 2.x
 
 1. Upload the contents of the folder (including `admin`,`ext`,`images`,`includes`) to the<root> folder of your osCommerce installation
 2. Make sure the Web User have write permissions to the following file `<admin>/orders.php`, because it will be extended to allow managing order transactions
-3. Log into the osCommerce's back office, Navigate to Modules > Payment , and click `Install Module` button. Select `MONETA` module and click `Install Module` button. Then you will see the module installed successfully like below:
+3. Log into the osCommerce's back office, Navigate to Modules > Payment , and click `Install Module` button. Select `UniversalPay` module and click `Install Module` button. Then you will see the module installed successfully like below:
 
 ![](https://github.com/learyeoin/media/blob/master/monetainstall.PNG)
 
